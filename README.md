@@ -47,7 +47,7 @@ An end-to-end **SQL → Python (XGBoost + SHAP) → Power BI** analytics project
 | :--- | :---: | :---: | :---: |
 | Logistic Regression (Baseline) | 0.911 | 0.72 | 0.70 |
 | Random Forest (Default) | 0.918 | 0.83 | 0.63 |
-| Random Forest (Tuned) | 0.919 | — | — |
+| Random Forest (Tuned) | 0.919 | 0.84 | 0.62 |
 | **XGBoost (Selected)** | **0.930** | **0.83** | **0.68** |
 
 **Active Cohort Risk Tiers (`4,720 Stayed Accounts`):**
